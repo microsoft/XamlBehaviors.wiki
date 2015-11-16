@@ -16,6 +16,6 @@ If there isn't a CLA on file, it will walk you through an all electronic process
 2. Brush up on some of our coding standards and other [Contributing Guidelines] (https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines). 
 3. Create a new Branch or Fork the repository.
 4. Add and verify your content!
-5. Submit a pull request to the main repository
+5. Submit a pull request to the master repository
 6. After your changes get merged, delete your branch. 
 7. Congratulations, you just contributed to the XAML Behaviors open source project!
