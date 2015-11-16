@@ -14,7 +14,7 @@ Using this Behavior allows the specified `MethodName` to be called on `TargetObj
 </Button>
 ```
 ### C&#35;
-```xml
+```cs
 public int Count { get; set; }
 
 public event PropertyChangedEventHandler PropertyChanged;
