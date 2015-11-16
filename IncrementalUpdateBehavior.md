@@ -1,7 +1,10 @@
 IncrementalUpdateBehavior attaches to the DataTemplate inside ListViewBase controls (i.e. ListView and GridView). It enables deferred rendering for specified elements in the ItemTemplate used by the view. 
 
-By specifying the `Phase` property in mrakup, the rendering order of elements can be controlled. 
+By specifying the `Phase` property in markup, the rendering order of elements can be controlled. 
 
+## Sample Code
+### XAML
+```xml
 <StackPanel>
         <Rectangle>
             <Interactivity:Interaction.Behaviors>
@@ -15,3 +18,4 @@ By specifying the `Phase` property in mrakup, the rendering order of elements ca
         </TextBlock>
     </StackPanel>
 </DataTemplate>
+```
