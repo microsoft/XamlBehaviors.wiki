@@ -1,4 +1,9 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
+* Contribution
+	 - Roadmap and Philosophy
+	 - Contributing Guidelines
+	 - Localization
+	 - About the Team
 * Behaviors Reference
 	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - [ChangePropertyAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ChangePropertyAction)
