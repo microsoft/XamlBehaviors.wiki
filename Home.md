@@ -17,9 +17,8 @@ Getting Started
 **More Info**
 
  - [Report a bug or ask a question](https://github.com/Microsoft/XamlBehaviors/issues)
- - [Contribute](https://github.com/Microsoft/XamlBehaviors/blob/master/CONTRIBUTING.md)
+ - [Contribute](https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
  - [License](http://opensource.org/licenses/MIT)
- - [FAQ](https://github.com/Microsoft/XamlBehaviors/blob/master/FAQ.md)
 
 Code Example
 ------------
