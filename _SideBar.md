@@ -1,6 +1,6 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki/XAML-Behaviors-Documentation)
 * Behaviors Reference
-	 - CallMethodAction
+	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - ChangePropertyAction
 	 - ControlStoryboardAction
 	 - DataTriggerBehavior
