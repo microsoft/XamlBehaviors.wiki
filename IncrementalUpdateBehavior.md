@@ -5,17 +5,18 @@ By specifying the `Phase` property in markup, the rendering order of elements ca
 ## Sample Code
 ### XAML
 ```xml
-<StackPanel>
-        <Rectangle>
-            <Interactivity:Interaction.Behaviors>
-                <Interactions:IncrementalUpdateBehavior Phase="2"/>
-            </Interactivity:Interaction.Behaviors>
-        </Rectangle>
-        <TextBlock Text="{Binding Count}">
-            <Interactivity:Interaction.Behaviors>
-                <Interactions:IncrementalUpdateBehavior Phase="1"/>
-            </Interactivity:Interaction.Behaviors>
-        </TextBlock>
-    </StackPanel>
+<DataTemplate x:Key="GridViewItem">
+        <StackPanel>
+                <Rectangle>
+                    <Interactivity:Interaction.Behaviors>
+                        <Interactions:IncrementalUpdateBehavior Phase="2"/>
+                    </Interactivity:Interaction.Behaviors>
+                </Rectangle>
+                <TextBlock Text="{Binding Count}">
+                    <Interactivity:Interaction.Behaviors>
+                        <Interactions:IncrementalUpdateBehavior Phase="1"/>
+                    </Interactivity:Interaction.Behaviors>
+                </TextBlock>
+          </StackPanel>
 </DataTemplate>
 ```
