@@ -2,11 +2,11 @@
 * Behaviors Reference
 	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - [ChangePropertyAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ChangePropertyAction)
-	 - ControlStoryboardAction
-	 - DataTriggerBehavior
-	 - EventTriggerBehavior
-	 - GoToStateAction
-	 - IncrementalUpdateBehavior
-	 - InvokeCommandAction
-	 - NavigateToPageAction
-	 - PlaySoundAction
+	 - [ControlStoryboardAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ControlStoryboardAction)
+	 - [DataTriggerBehavior] (https://github.com/Microsoft/XamlBehaviors/wiki/DataTriggerBehavior)
+	 - [EventTriggerBehavior] (https://github.com/Microsoft/XamlBehaviors/wiki/EventTriggerBehavior)
+	 - [GoToStateAction] (https://github.com/Microsoft/XamlBehaviors/wiki/GoToStateAction)
+	 - [IncrementalUpdateBehavior] (https://github.com/Microsoft/XamlBehaviors/wiki/IncrementalUpdateBehavior)
+	 - [InvokeCommandAction] (https://github.com/Microsoft/XamlBehaviors/wiki/InvokeCommandAction)
+	 - [NavigateToPageAction] (https://github.com/Microsoft/XamlBehaviors/wiki/NavigateToPageAction)
+	 - [PlaySoundAction] (https://github.com/Microsoft/XamlBehaviors/wiki/PlaySoundAction)
