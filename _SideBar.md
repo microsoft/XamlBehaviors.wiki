@@ -1,5 +1,5 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki/XAML-Behaviors-Documentation)
-* API Reference
+* Behaviors Reference
 	 - CallMethodAction
 	 - ChangePropertyAction
 	 - ControlStoryboardAction
