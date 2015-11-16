@@ -1,4 +1,4 @@
-* [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki/XAML-Behaviors-Documentation)
+* [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
 * Behaviors Reference
 	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - [ChangePropertyAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ChangePropertyAction)
