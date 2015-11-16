@@ -1,7 +1,7 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
 * Contribution
-	 - Roadmap and Philosophy
-	 - Contributing Guidelines
+	 - [Roadmap and Philosophy] (https://github.com/Microsoft/XamlBehaviors/wiki/Roadmap-and-Philosophy)
+	 - [Contributing Guidelines] (https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines)
 	 - Localization
 	 - About the Team
 * Behaviors Reference
