@@ -18,3 +18,4 @@ If there isn't a CLA on file, it will walk you through an all electronic process
 4. Add and verify your content!
 5. Submit a pull request to the main repository
 6. After your changes get merged, delete your branch. 
+7. Congratulations, you just contributed to the XAML Behaviors open source project!
