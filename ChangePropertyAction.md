@@ -1,5 +1,7 @@
 ChangePropertyAction represents an action that will change a specified property to a specified value when invoked.
 
+Using this behavior causes the `PropertyName` on the `TargetObject` to be changed to a specified `Value`
+
 ## Sample Code
 ### XAML
 ```xml
