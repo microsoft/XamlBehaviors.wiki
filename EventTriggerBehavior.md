@@ -4,6 +4,7 @@ This Behaviors listens for the specified `EventName` to happen on `SourceObject`
 
 ## Sample Code
 ### XAML
+```xml
 <Button x:Name="button">
     <Interactivity:Interaction.Behaviors>
         <Interactions:EventTriggerBehavior EventName="Click" SourceObject="{Binding ElementName=button}">
@@ -11,3 +12,4 @@ This Behaviors listens for the specified `EventName` to happen on `SourceObject`
         </Interactions:EventTriggerBehavior>
     </Interactivity:Interaction.Behaviors>
 </Button>
+```
