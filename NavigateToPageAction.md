@@ -5,11 +5,11 @@ This Behaviors enables the navigation to `TargetPage` with the option of passing
 ## Sample Code
 ### XAML
 ```
-Button x:Name="button">
-    &lt;Interactivity:Interaction.Behaviors>
-        &lt;Interactions:EventTriggerBehavior EventName="Click" SourceObject="{Binding ElementName=button}">
-            &lt;Interactions:NavigateToPageAction TargetPage="XAMLBehaviorsSample.NavigatePageSample"/>
-        &lt;/Interactions:EventTriggerBehavior>
-    &lt;/Interactivity:Interaction.Behaviors>
-&lt;/Button>
+<Button x:Name="button">
+    <Interactivity:Interaction.Behaviors>
+        <Interactions:EventTriggerBehavior EventName="Click" SourceObject="{Binding ElementName=button}">
+            <Interactions:NavigateToPageAction TargetPage="XAMLBehaviorsSample.NavigatePageSample"/>
+        </Interactions:EventTriggerBehavior>
+    </Interactivity:Interaction.Behaviors>
+</Button>
 ```
