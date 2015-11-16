@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki/XAML-Behaviors-Documentation)
 * API Reference
 	 - CallMethodAction
 	 - ChangePropertyAction
