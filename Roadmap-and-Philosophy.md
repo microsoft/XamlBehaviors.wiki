@@ -5,7 +5,7 @@ We will be releasing updates to the XAML Behaviors NuGet package on a quarterly 
 ## Philosophy and Project Goals
 Behaviors will evolve as people contribute to the project. Laying down the philosophy and goals for Behaviors will help guide the types of contributions we receive. 
 
-Our broad goals for the project:
+### Our broad goals for the project:
 **Targeting common interactive scenarios**
 Behaviors should be a toolkit that targets a wide audience of developers, and empowers them to be more productive. The Behaviors taken into the project should address common and core user scenarios that many people will find value in. To ensure that developers get the most out of what is published, Behaviors that address uncommon and limited scenarios will not be accepted (we encourage shipping these are other NuGet packages, that express a dependency on the core Behaviors NuGet package). 
 
