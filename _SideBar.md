@@ -1,8 +1,11 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
+* Using the Behaviors NuGet Package
+	 - [Symbols for Debugging] (https://github.com/Microsoft/XamlBehaviors/wiki/Symbols-for-Debugging)
+	 - [Versioning] (https://github.com/Microsoft/XamlBehaviors/wiki/Versioning)
 * [Contribution] (https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
 	 - [Roadmap and Philosophy] (https://github.com/Microsoft/XamlBehaviors/wiki/Roadmap-and-Philosophy)
 	 - [Contributing Guidelines] (https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines)
-	 - Localization
+	 - [Localization] (https://github.com/Microsoft/XamlBehaviors/wiki/Localization)
 	 - About the Team
 * API Reference
 * Behaviors Reference
