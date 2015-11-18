@@ -22,16 +22,18 @@ Rather than concentrating on new tooling and the authoring experience behind Beh
 
 Behaviors support both native and managed projects. While expecting more development and contributions on the C# side, there should still be adequate C++ support. If a Behavior does not utilize reflection, considerations should be made to add a C++ version to make sure no language gets left behind. 
 
-
 ## Schedule
 |Milestone|Release Week|
 |---------|------------|
-|RTW - 1.0.3|30 Nov 2015|
-|Update 1 - 1.1.0|22 Feb 2016|
-|Update 2 - 1.2.0|23 May 2016|
-|Update 3 - 1.3.0|Late August 2016|
+|RTM|30 Nov 2015|
+|Update 1|22 Feb 2016|
+|Update 2|23 May 2016|
+|Update 3|Late August 2016|
 
-## Milestone Themes
-### Beta - Releasing XAML Behaviors to Open Source
-During this period we want to make sure that the release of the RTW version is XAML Behaviors has feature parity to the Extension SDK experience in Visual Studio. We want to ensure that experience of using Behaviors to build UWP apps is the same as the experience was with the Extension SDK for 8.1 Universal apps. 
+## Feature Roadmap
+Guided by our broad goals, we will evaluate the contributions made to the project. Additionally, going forward, based on the feedback we receive, will determine the direction of Behaviors. If there is demand to expand in a certain way, we want to move towards that.
 
+Some areas we would like to consider:
+* Cross XAML support (WPF, Xamarin)
+* Workflow specific toolkits (i.e. Animation, Transitions and Effects, etc.)
+* Visual Basic support
