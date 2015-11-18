@@ -1,5 +1,5 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
-* Using the Behaviors NuGet Package
+* Using Behaviors NuGet
 	 - [Symbols for Debugging] (https://github.com/Microsoft/XamlBehaviors/wiki/Symbols-for-Debugging)
 	 - [Versioning] (https://github.com/Microsoft/XamlBehaviors/wiki/Versioning)
 * [Contribution] (https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
