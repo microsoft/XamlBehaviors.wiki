@@ -1,9 +1,10 @@
 * [Introduction] (https://github.com/Microsoft/XamlBehaviors/wiki)
-* Contribution
+* [Contribution] (https://github.com/Microsoft/XamlBehaviors/wiki/Contribute-to-XAML-Behaviors)
 	 - [Roadmap and Philosophy] (https://github.com/Microsoft/XamlBehaviors/wiki/Roadmap-and-Philosophy)
 	 - [Contributing Guidelines] (https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines)
 	 - Localization
 	 - About the Team
+* API Reference
 * Behaviors Reference
 	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - [ChangePropertyAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ChangePropertyAction)
