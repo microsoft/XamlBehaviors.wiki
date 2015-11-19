@@ -7,7 +7,7 @@
 	 - [Contributing Guidelines] (https://github.com/Microsoft/XamlBehaviors/wiki/Contributing-Guidelines)
 	 - [Localization] (https://github.com/Microsoft/XamlBehaviors/wiki/Localization)
 	 - [About the Team] (https://github.com/Microsoft/XamlBehaviors/wiki/About-the-Team)
-* API Reference
+* [API Reference] (https://github.com/Microsoft/XamlBehaviors/wiki/API-Reference)
 * Behaviors Reference
 	 - [CallMethodAction] (https://github.com/Microsoft/XamlBehaviors/wiki/CallMethodAction)
 	 - [ChangePropertyAction] (https://github.com/Microsoft/XamlBehaviors/wiki/ChangePropertyAction)
