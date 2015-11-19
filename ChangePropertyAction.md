@@ -14,4 +14,6 @@ Using this behavior causes the `PropertyName` on the `TargetObject` to be change
 </Button>
 ```
 
+***
+
 **Note**: There was a [change in the API] (https://github.com/Microsoft/XamlBehaviors/wiki/API-Reference#xaml-behaviors-api-changes) for this Behavior. `PropertyName` takes in type `PropertyPath` instead of `string`.
