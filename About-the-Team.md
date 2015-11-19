@@ -1,3 +1,3 @@
 We are working with a committee of Microsoft MVP leaders to guide the Behaviors project, and evaluate incoming pull requests.
 
-![aaa](https://www.dropbox.com/s/mbb4zgtixzma833/BehaviorsTeamPic.png?dl=1)
+![aaa](https://photos-4.dropbox.com/t/2/AAA3hE-8-Ek0KZiWXcu6BphTigRHb3ZWHJVJRnbX9f6VTg/12/12241541/png/32x32/3/1447916400/0/2/BehaviorsTeamPic.png/EOq4jAkYoAggASgB/Rv9brVWlqp3jHLLmO69g5hnoFmieewKfCiIsoMEchS0%2CtHX8SSj43S-EMzP4xjcouImQSoA4ZvhcFy_WwrcPLzQ%2CI98oRS8CfvTOOu34K_bIjOg0LNs75JgCuk_Azj07VUs%2ChjSliW4ij2zviTEU8SgdjDv347AWaWWtkRIEHKB0uK8%2CN80UjRWaCZe_WpjxjtcDnSa07pmGxazfci4l9HZPWL8?size_mode=2&size=1600x1200)
