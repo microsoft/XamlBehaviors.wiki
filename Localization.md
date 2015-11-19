@@ -1,6 +1,6 @@
 ### Localize Behaviors to a new language
 
-1. Install [VS Extension Multilingual App Toolkit] (https://visualstudiogallery.msdn.microsoft.com/5e2a913c-709c-44e6-8b90-a552eede1903) (MAT).
+1. Install [VS Extension Multilingual App Toolkit] (https://visualstudiogallery.msdn.microsoft.com/5e2a913c-709c-44e6-8b90-a552eede1903) (MAT)
 	- This will allow you to add and edit .xlf files
 2.	For Managed and Native solutions, Interactions and Interactive projects
 	- `Project > Multilingual App Toolkit > Add translation language`
