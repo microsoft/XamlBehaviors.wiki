@@ -2,7 +2,7 @@ We are working with a committee of Microsoft MVP leaders to guide the Behaviors 
 
 ***
 
-Our team of MVP leaders includes:
+## Our team of MVP leaders includes:
 * Laurent Bugnion ([@LBugnion] (https://twitter.com/LBugnion))
 * Corrado Cavalli ([@corcav] (https://twitter.com/corcav))
 * Brian Lagunas ([@brianlagunas] (https://twitter.com/brianlagunas))
