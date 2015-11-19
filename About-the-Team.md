@@ -14,4 +14,4 @@ Our team of MVP leaders includes:
 ![Behaviors Team Photo](http://go.microsoft.com/fwlink/?LinkID=708583)
 ***
 
-Feel free to tweet at us, or [email us] (<xamlbehaviors@microsoft.com>)
+Feel free to tweet at us, or [email us] <xamlbehaviors@microsoft.com>
