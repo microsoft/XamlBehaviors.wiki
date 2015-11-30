@@ -45,8 +45,8 @@ Using statements should be sorted alphabetically, with preference given to Frame
 ### (C#) 
 * **Do**: Use `this`
 
-Reference all class members by using ‘this.’ before class members (fields, events, methods, properties). 
-* **Do NOT** use “_” or “m_” prefixes for class members.
+Reference all class members by using `this.` before class members (fields, events, methods, properties). 
+* **Do NOT** use `_` or `m_` prefixes for class members.
 
 Do not use Hungarian naming prefixes.
  
@@ -57,9 +57,9 @@ Minimize the use of var in all of our codebases.  Var will produce a variable wh
 ### (C++) 
 * **Do**: Use `m_`
 
-Reference all class fields by prefixing the variable name with 'm_'.  Do not use Hungarian naming prefixes.  
+Reference all class fields by prefixing the variable name with `m_`.  Do not use Hungarian naming prefixes.  
 
-* **Do not** use "_" or "__" to prefix names.
+* **Do not** use `_` or `__` to prefix names.
 
 * **Prefer**: `auto`
 
