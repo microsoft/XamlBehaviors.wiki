@@ -12,7 +12,7 @@ We are working with a committee of Microsoft MVP leaders to guide the Behaviors 
 * Fons Sonnemans ([@fonssonnemans] (https://twitter.com/fonssonnemans))
 * Joost van Schaik ([@LocalJoost] (https://twitter.com/LocalJoost))
 
-![Behaviors Team Photo](http://bit.ly/1PoILEg)
+![Behaviors Team Photo](https://dl.dropboxusercontent.com/u/12241541/BehaviorsTeamPic.png)
 ***
 
 Feel free to tweet at us, or email us at <xamlbehaviors@microsoft.com>
