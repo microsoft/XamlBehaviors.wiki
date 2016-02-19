@@ -13,6 +13,7 @@ Getting Started
 
  - [Documentation](https://github.com/Microsoft/XamlBehaviors/wiki)
  - [Samples](/samples)
+ - [Changelog] (https://github.com/Microsoft/XamlBehaviors/wiki/Changelog)
 
 **More Info**
 
