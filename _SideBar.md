@@ -19,3 +19,4 @@
 	 - [InvokeCommandAction] (https://github.com/Microsoft/XamlBehaviors/wiki/InvokeCommandAction)
 	 - [NavigateToPageAction] (https://github.com/Microsoft/XamlBehaviors/wiki/NavigateToPageAction)
 	 - [PlaySoundAction] (https://github.com/Microsoft/XamlBehaviors/wiki/PlaySoundAction)
+* [Changelog] (https://github.com/Microsoft/XamlBehaviors/wiki/Changelog)
