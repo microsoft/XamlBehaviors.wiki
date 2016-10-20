@@ -2,8 +2,8 @@ Updated February 19, 2016
 
 # Managed
 ## Version 2.0.0
-* Fixed [https://github.com/Microsoft/XamlBehaviors/issues/89](Issue #89), Behaviors now support x:Bind
-* Fixed [https://github.com/Microsoft/XamlBehaviors/issues/103](Issue #103), InvokeCommand no longer throws an exception when CommandParameter is set to NULL
+* Fixed [Issue #89](https://github.com/Microsoft/XamlBehaviors/issues/89), Behaviors now support x:Bind
+* Fixed [Issue #103][https://github.com/Microsoft/XamlBehaviors/issues/103], InvokeCommand no longer throws an exception when CommandParameter is set to NULL
 * Enabled unit testing building
 * Added interface for triggers
 
