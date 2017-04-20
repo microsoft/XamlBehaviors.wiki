@@ -1,3 +1,3 @@
-Version files are all collected together into the source trees for the two SDKs in `src\<SDK>\Version` ([Managed] (https://github.com/Microsoft/XamlBehaviors/tree/master/src/BehaviorsSDKManaged/Version) and [Native] (https://github.com/Microsoft/XamlBehaviors/tree/master/src/BehaviorsSDKNative/Version))
+Version files are all collected together into the source trees for the two SDKs in `src\<SDK>\Version` ([Managed](https://github.com/Microsoft/XamlBehaviors/tree/master/src/BehaviorsSDKManaged/Version) and [Native](https://github.com/Microsoft/XamlBehaviors/tree/master/src/BehaviorsSDKNative/Version))
 
 When revising a version for either SDK, be sure to change it in all files represented here before rebuilding and re-packaging. Keeping the NuGet package version in sync with the assemblies in that package will help avoid confusion.
