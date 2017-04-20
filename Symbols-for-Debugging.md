@@ -22,5 +22,5 @@ In VS, setting http://srv.symbolsource.org/pdb/Public as a symbol file location 
 
 **Full details at**:
 
-- [http://docs.nuget.org/Create/Creating-and-Publishing-a-Symbol-Package] (http://docs.nuget.org/Create/Creating-and-Publishing-a-Symbol-Package)
-- [http://www.symbolsource.org/Public/Home/VisualStudio] (http://www.symbolsource.org/Public/Home/VisualStudio)
+- [http://docs.nuget.org/Create/Creating-and-Publishing-a-Symbol-Package](http://docs.nuget.org/Create/Creating-and-Publishing-a-Symbol-Package)
+- [http://www.symbolsource.org/Public/Home/VisualStudio](http://www.symbolsource.org/Public/Home/VisualStudio)
