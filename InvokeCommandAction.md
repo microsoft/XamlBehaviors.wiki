@@ -9,7 +9,7 @@ Using the Behavior invokes the specified `Command` with the option to pass in ar
     <Interactivity:Interaction.Behaviors>
         <Interactions:EventTriggerBehavior EventName="Click" SourceObject="{Binding ElementName=button1}">
             <Interactions:InvokeCommandAction Command="{Binding UpdateCountCommand}"/>
-        <;/Interactions:EventTriggerBehavior>
+        </Interactions:EventTriggerBehavior>
     </Interactivity:Interaction.Behaviors>
 </Button>
 ```
