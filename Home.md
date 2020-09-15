@@ -26,7 +26,7 @@ Code Example
 ------------
 For an example of using Behaviors in an application, here is a snippet of XAML:
 ```xml
-<Button>
+<Button xmlns:Core="using:Microsoft.Xaml.Interactions.Core" xmlns:Interactivity="using:Microsoft.Xaml.Interactivity">
     <Interactivity:Interaction.Behaviors>
         <Core:EventTriggerBehavior EventName="Click">
             <Core:ChangePropertyAction PropertyName="Background">
